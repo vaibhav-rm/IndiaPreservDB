@@ -1,0 +1,27 @@
+INFO:     Will watch for changes in these directories: ['/home/vaibhav/projects/IndiaPreservDB/backend']
+/home/vaibhav/.local/lib/python3.14/site-packages/pydantic/_internal/_config.py:386: UserWarning: Valid config keys have changed in V2:
+* 'orm_mode' has been renamed to 'from_attributes'
+  warnings.warn(message, UserWarning)
+/home/vaibhav/.local/lib/python3.14/site-packages/pydantic/_internal/_config.py:386: UserWarning: Valid config keys have changed in V2:
+* 'orm_mode' has been renamed to 'from_attributes'
+  warnings.warn(message, UserWarning)
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [10102] using StatReload
+/home/vaibhav/.local/lib/python3.14/site-packages/pydantic/_internal/_config.py:386: UserWarning: Valid config keys have changed in V2:
+* 'orm_mode' has been renamed to 'from_attributes'
+  warnings.warn(message, UserWarning)
+/home/vaibhav/.local/lib/python3.14/site-packages/pydantic/_internal/_config.py:386: UserWarning: Valid config keys have changed in V2:
+* 'orm_mode' has been renamed to 'from_attributes'
+  warnings.warn(message, UserWarning)
+INFO:     Started server process [10192]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     172.17.14.254:49966 - "GET /api/barcode/8901491101836 HTTP/1.1" 200 OK
+INFO:     172.17.14.254:53524 - "GET /api/barcode/8901764092206 HTTP/1.1" 200 OK
+INFO:     172.17.14.254:50650 - "GET /api/preservatives HTTP/1.1" 200 OK
+INFO:     172.17.14.254:36372 - "GET /api/products HTTP/1.1" 200 OK
+INFO:     172.17.14.254:36372 - "GET /api/products HTTP/1.1" 200 OK
+INFO:     172.17.14.254:41834 - "GET /api/barcode/5449000000996 HTTP/1.1" 200 OK
+Error calling OFF API for 5604112602999: HTTP Error 404: Not Found
+INFO:     172.17.14.254:51548 - "GET /api/barcode/5604112602999 HTTP/1.1" 404 Not Found
+INFO:     172.17.14.254:50686 - "GET /api/barcode/5000112604894 HTTP/1.1" 200 OK
